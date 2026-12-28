@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hippogripper"
+version = "0.1.0"
+description = "Driver and CLI for the 3D-printed STS3215 adaptive gripper"
+requires-python = ">=3.8"
+dependencies = ["pyserial>=3.4"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+hippogripper = "hippogripper.cli:main"
+
+[tool.setuptools]
+packages = ["hippogripper"]

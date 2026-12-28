@@ -1,0 +1,5 @@
+sts_gripper:
+  ros__parameters:
+    port: /dev/ttyACM0
+    calibration_file: ""      # absolute path to the gripper.json written by `hippogripper calibrate`
+    default_force: 15.0       # N per finger
